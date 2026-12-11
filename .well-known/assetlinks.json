@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.ramadanseleem.twa",
+    "sha256_cert_fingerprints": ["59:97:D9:F7:A2:61:B2:09:39:E5:CC:1F:68:DD:25:6B:D4:53:BC:7A:7E:50:C6:46:25:1A:4E:7B:77:6A:40:06"]
+  }
+}]
